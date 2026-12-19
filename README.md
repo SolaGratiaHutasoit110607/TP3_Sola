@@ -2,26 +2,26 @@
 
 Character Manager adalah aplikasi Java berbasis console yang menjadi fondasi model data untuk game RPG sederhana. Class `Character` menerapkan prinsip encapsulation (atribut private, akses lewat getter/setter dengan validasi), dan `CharacterType` berupa enum agar jenis karakter selalu valid. `Main` mendemonstrasikan pembuatan karakter, kenaikan level dengan penghitungan ulang HP dan attack, atribut `mana`, serta pengecekan `isAlive()`.
 
-## Struktur Folder
-
-TP3_Sola/
-├── Screenshot/
-│   └── Output_Tp3.png
-├── src/
-│   ├── com/
-│   │   └── unpri/
-│   │       └── charactermanager/
-│   │           └── model/
-│   │               ├── Character.java
-│   │               └── CharacterType.java
-│   └── Main.java
-└── README.md
 ## Screenshot Output
 
 ![Output program](Screenshot/Output_Tp3.png)
 
+## Struktur Folder
+
+```
+TP3_Sola/
+├── README.md
+├── Screenshot/
+│   └── Output_Tp3.png
+└── src/
+    ├── Main.java
+    └── com/unpri/charactermanager/model/
+        ├── Character.java
+        └── CharacterType.java
+```
+
 ## Identitas
 
 - **Nama lengkap:** Sola Gratia Hutasoit
-- **NIM:** [253303621286]
-- **Link Google Docs (Bagian D):** [https://docs.google.com/document/d/1xs0x4kYOwM1PLqvYKu5NX8363OZEmkpKEZ5AvmxM_fQ, https://docs.google.com/document/d/18RHBzT30HZFWkxn-mPbZDtSBxyVVRqAcSK6tWVO_w68]
+- **NIM:** 253303621286
+- **Link Google Docs (Bagian D):** [Buka dokumen](https://docs.google.com/document/d/1xs0x4kYOwM1PLqvYKu5NX8363OZEmkpKEZ5AvmxM_fQ/edit?usp=sharing)
