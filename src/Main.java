@@ -1,45 +1,47 @@
-
 import com.unpri.charactermanager.model.Character;
 import com.unpri.charactermanager.model.CharacterType;
-import com.unpri.charactermanager.model.CharacterManager;
-import com.unpri.charactermanager.view.MainWindow;
-
-import javax.swing.SwingUtilities;
 
 public class Main {
-
     public static void main(String[] args) {
 
-        // Membuat dan mengisi data karakter
-        CharacterManager manager = new CharacterManager();
+        System.out.println("=== Character Manager v0.1 ===");
 
-        manager.addCharacter(
-            new Character("Arjuna", CharacterType.WARRIOR, 5)
-        );
+        // Membuat 3 object Character menggunakan constructor pertama
+        Character hero = new Character("Arjuna", CharacterType.WARRIOR, 5);
+        Character wizard = new Character("Merlin", CharacterType.MAGE, 3);
+        Character scout = new Character("Athena", CharacterType.ARCHER, 4);
 
-        manager.addCharacter(
-            new Character("Merlin", CharacterType.MAGE, 3)
-        );
+        // Menampilkan ketiganya menggunakan toString()
+        System.out.println(hero);
+        System.out.println(wizard);
+        System.out.println(scout);
 
-        manager.addCharacter(
-            new Character("Athena", CharacterType.ARCHER, 4)
-        );
+        // Demo level up
+        System.out.println();
+        System.out.println(">> " + hero.getName() + " level up!");
+        hero.setLevel(hero.getLevel() + 1);   // HP & Attack dihitung ulang otomatis
+        System.out.println("After level up: " + hero);
 
-        // Dua karakter tambahan untuk tugas TP8
-        manager.addCharacter(
-            new Character("Bima", CharacterType.WARRIOR, 7)
-        );
+        System.out.println();
+        System.out.println(">> Nama karakter: " + hero.getName());
+        System.out.println(">> Jenis karakter: " + hero.getType());
+        System.out.println(">> HP saat ini: " + hero.getHitPoints());
 
-        manager.addCharacter(
-            new Character("Luna", CharacterType.MAGE, 5)
-        );
+        // ===== Demo Bagian B: atribut mana & isAlive() =====
+        System.out.println();
+        System.out.println("=== Demo Mini-Challenge ===");
+        Character healer = new Character("Selene", CharacterType.HEALER, 2);
+        healer.setMana(80);
+        System.out.println(healer);
+        System.out.println(">> " + healer.getName() + " masih hidup? " + healer.isAlive());
 
-        // Menjalankan GUI pada Event Dispatch Thread
-        SwingUtilities.invokeLater(() -> {
-            MainWindow window =
-                new MainWindow(manager.getAllCharacters());
+        healer.setHitPoints(0);
+        System.out.println(">> Setelah HP 0, masih hidup? " + healer.isAlive());
 
-            window.setVisible(true);
-        });
+        try {
+            healer.setMana(-5);
+        } catch (IllegalArgumentException e) {
+            System.out.println(">> Error validasi: " + e.getMessage());
+        }
     }
 }
