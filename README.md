@@ -16,10 +16,12 @@ TP3_Sola/
 │   │               └── CharacterType.java
 │   └── Main.java
 └── README.md
+## Screenshot Output
 
+![Output program](Screenshot/Output_Tp3.png)
 
 ## Identitas
 
 - **Nama lengkap:** Sola Gratia Hutasoit
 - **NIM:** [253303621286]
-- **Link Google Docs (Bagian D):** [https://docs.google.com/document/d/1CUKjynZZqhZyW8d0D3qhMEGxTxrDEeymYLPiXgj2B3U/edit?tab=t.0]
+- **Link Google Docs (Bagian D):** [https://docs.google.com/document/d/1xs0x4kYOwM1PLqvYKu5NX8363OZEmkpKEZ5AvmxM_fQ, https://docs.google.com/document/d/18RHBzT30HZFWkxn-mPbZDtSBxyVVRqAcSK6tWVO_w68]
