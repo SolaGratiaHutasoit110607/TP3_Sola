@@ -24,4 +24,4 @@ TP3_Sola/
 
 - **Nama lengkap:** Sola Gratia Hutasoit
 - **NIM:** 253303621286
-- **Link Google Docs (Bagian D):** [Buka dokumen](https://docs.google.com/document/d/1xs0x4kYOwM1PLqvYKu5NX8363OZEmkpKEZ5AvmxM_fQ/edit?usp=sharing)
+- **Link Google Docs (Bagian D):** [Buka dokumen](https://docs.google.com/document/d/1R5Na-GF80R_a1PzUvuBbNqblABcrhshuifjoIQrRZWI/edit?usp=sharing)
